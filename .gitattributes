@@ -1,0 +1,4 @@
+# Linux-side files must keep LF endings
+*.sh text eol=lf
+Dockerfile text eol=lf
+*.bat text eol=crlf

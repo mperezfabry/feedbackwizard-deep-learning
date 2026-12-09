@@ -1,0 +1,35 @@
+# Python 3.14 (see ../.python-version). Direct dependencies, pinned.
+# Exact reproduction of the whole tree: pip install -r requirements.lock.txt
+
+# --- graph + API --------------------------------------------------------------
+langgraph==1.2.22
+fastapi==0.163.1
+uvicorn[standard]==0.54.0
+python-multipart==0.0.34
+python-dotenv==1.2.4
+pydantic==2.14.3
+
+# --- documents ------------------------------------------------------------------
+pymupdf==2.1                          # PDF → page PNGs, text layer
+openpyxl==3.1.5                         # .xlsx gradebook (.ods is read without a dependency)
+pillow==13.0.0                          # phone photos (EXIF rotation)
+pyarrow==26.0.1                         # standards lookup table (Parquet)
+
+# --- deterministic / classic ML -----------------------------------------------
+numpy==2.5.5
+thefuzz==0.22.1                          # name ↔ roster
+scikit-learn==1.9.1                     # TF-IDF + LogisticRegression
+symspellpy==6.10.2                       # spell check
+opencv-python==5.1.0.95                 # bubble sheets, photo page detection (docTR needs the non-headless build)
+sentence-transformers==6.3.0            # all-MiniLM-L6-v2 (pulls torch)
+torch==2.15.0                           # CPU build: --extra-index-url https://download.pytorch.org/whl/cpu
+torchvision==0.29.2
+faiss-cpu==1.16.0                       # standards vector store
+
+# --- local OCR (handwriting) ----------------------------------------------------
+python-doctr==1.1.0                     # word boxes + printed text
+# TrOCR (microsoft/trocr-base-handwritten) runs through `transformers`, already pulled in by sentence-transformers
+peft==0.22.0                             # LoRA adapters: per-student handwriting models (app/handwriting.py)
+
+# --- LLM (feedback; de-identified OCR fallback) ------------------------------------------------
+anthropic==2.9.0

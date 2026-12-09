@@ -1,0 +1,106 @@
+{
+  "assignments": [
+    {
+      "id": "bio-u3-quiz",
+      "title": "Unit 3 Quiz: Cell Division",
+      "type": "mcq",
+      "num_choices": 4,
+      "points_per_question": 1,
+      "answer_key": {
+        "1": "B",
+        "2": "D",
+        "3": "A",
+        "4": "C",
+        "5": "B",
+        "6": "A",
+        "7": "D",
+        "8": "C",
+        "9": "B",
+        "10": "A"
+      },
+      "question_topics": {
+        "1": "mitosis phases",
+        "2": "cytokinesis",
+        "3": "chromosomes",
+        "4": "meiosis",
+        "5": "cell cycle checkpoints"
+      },
+      "exemplars": [
+        "Unit 3 Quiz Cell Division Name Date Period Fill in the bubble completely for each answer A B C D",
+        "Cell Division quiz mitosis meiosis prophase metaphase anaphase telophase cytokinesis bubble answer sheet",
+        "Quiz unit 3 choose the best answer chromosomes chromatids spindle fibers checkpoint"
+      ]
+    },
+    {
+      "id": "ela-argument-essay",
+      "title": "Argumentative Essay: Should School Start Later?",
+      "type": "essay",
+      "prompt": "Write an argumentative essay taking a position on whether high schools should start later in the morning. Support your claim with evidence and address a counterclaim.",
+      "rubric": {
+        "criteria": [
+          {
+            "id": "claim",
+            "name": "Claim",
+            "weight_pct": 30,
+            "levels": {
+              "1": "No clear position, or the position is unrelated to the prompt.",
+              "2": "A position is implied but vague or inconsistent.",
+              "3": "States a clear position on whether school should start later.",
+              "4": "States a precise, arguable claim about later school start times and previews the reasons."
+            }
+          },
+          {
+            "id": "evidence",
+            "name": "Evidence",
+            "weight_pct": 40,
+            "levels": {
+              "1": "Little or no support; opinions only.",
+              "2": "General support with few specifics.",
+              "3": "Relevant evidence such as sleep research or statistics supports the claim.",
+              "4": "Specific, well-chosen evidence (sleep research, statistics, expert quotes) is explained and tied to the claim."
+            }
+          },
+          {
+            "id": "counterclaim",
+            "name": "Counterclaim",
+            "weight_pct": 20,
+            "levels": {
+              "1": "Opposing views are not mentioned.",
+              "2": "An opposing view is mentioned but not answered.",
+              "3": "Acknowledges an opposing view such as bus schedules and responds to it.",
+              "4": "Fairly presents a strong counterclaim, such as bus costs or after-school jobs, and convincingly rebuts it."
+            }
+          },
+          {
+            "id": "conventions",
+            "name": "Conventions (spelling & grammar)",
+            "weight_pct": 10,
+            "levels": {
+              "1": "Frequent errors interfere with meaning.",
+              "2": "Several errors.",
+              "3": "Few errors.",
+              "4": "Virtually error-free."
+            }
+          }
+        ]
+      },
+      "exemplars": [
+        "Should school start later argumentative essay teenagers sleep later start times students would be more alert",
+        "Many teens do not get enough sleep. Starting school at 8:30 would improve grades. Some people argue buses would cost more, however",
+        "Argumentative essay school start time claim evidence counterclaim adolescents circadian rhythm"
+      ]
+    },
+    {
+      "id": "ela-reflection",
+      "title": "Free Response Reflection",
+      "type": "essay",
+      "prompt": "Reflect on a book you read this quarter and explain how a character changed.",
+      "rubric": null,
+      "exemplars": [
+        "Reflection the character changed throughout the novel at the beginning she was afraid but by the end",
+        "In the book I read this quarter the main character learns that friendship matters more than winning",
+        "Free response reflection book character development theme changed over time"
+      ]
+    }
+  ]
+}

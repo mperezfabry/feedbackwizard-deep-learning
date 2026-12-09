@@ -1,0 +1,41 @@
+{
+  "_note": "PLACEHOLDERS. ELA items paraphrase Common Core writing anchors; SAMPLE.SS.* are invented. Drop your state's standards in the course folder as standards.csv (columns: id, text).",
+  "standards": [
+    {
+      "id": "W.9-10.1",
+      "text": "Write arguments to support claims in an analysis of substantive topics, using valid reasoning and relevant and sufficient evidence."
+    },
+    {
+      "id": "W.9-10.2",
+      "text": "Write informative or explanatory texts to examine and convey complex ideas clearly and accurately through effective selection and organization of content."
+    },
+    {
+      "id": "W.9-10.3",
+      "text": "Write narratives to develop real or imagined experiences or events using effective technique, well-chosen details, and well-structured event sequences."
+    },
+    {
+      "id": "RL.9-10.3",
+      "text": "Analyze how complex characters develop over the course of a text, interact with other characters, and advance the plot or develop the theme."
+    },
+    {
+      "id": "RL.9-10.2",
+      "text": "Determine a theme or central idea of a text and analyze in detail its development, including how it emerges and is shaped by specific details."
+    },
+    {
+      "id": "W.9-10.9",
+      "text": "Draw evidence from literary or informational texts to support analysis, reflection, and research."
+    },
+    {
+      "id": "SAMPLE.SS.1",
+      "text": "Analyze the causes and effects of major historical events using primary and secondary sources."
+    },
+    {
+      "id": "SAMPLE.SS.2",
+      "text": "Evaluate how political, economic, and social factors shaped a historical period or movement."
+    },
+    {
+      "id": "SAMPLE.SS.3",
+      "text": "Construct a historical argument supported by evidence, chronology, and context."
+    }
+  ]
+}

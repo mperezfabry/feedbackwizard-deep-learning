@@ -1,0 +1,29 @@
+{
+  "class": "Synthetic demo",
+  "students": [
+    {
+      "id": "S1001",
+      "name": "Demo Student 01"
+    },
+    {
+      "id": "S1002",
+      "name": "Demo Student 02"
+    },
+    {
+      "id": "S1003",
+      "name": "Demo Student 03"
+    },
+    {
+      "id": "S1004",
+      "name": "Demo Student 04"
+    },
+    {
+      "id": "S1005",
+      "name": "Demo Student 05"
+    },
+    {
+      "id": "S1006",
+      "name": "Demo Student 06"
+    }
+  ]
+}
